@@ -1,0 +1,11 @@
+{
+    "Buy Monitor": {
+        "completed": false
+    },
+    "Again": {
+        "completed": true
+    },
+    "Buy bag": {
+        "completed": false
+    }
+}
