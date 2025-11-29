@@ -1,8 +1,17 @@
 {
-    "Buy Monitor": {
+    "Finish Stranger Things - season 1": {
+        "completed": true
+    },
+    "Finish Stranger Things - season 2": {
         "completed": false
     },
-    "Buy bag": {
+    "Finish Stranger Things - season 3": {
+        "completed": false
+    },
+    "Finish Stranger Things - season 4": {
+        "completed": false
+    },
+    "Finish Stranger Things - season 5": {
         "completed": false
     }
 }
